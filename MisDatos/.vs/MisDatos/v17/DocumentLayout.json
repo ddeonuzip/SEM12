@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Maria Fernanda\\OneDrive\\Systems\\Ecolecu\u00E1\\SEMANA12UPN\\MisDatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0DE59E1-945B-4065-BC6A-962DB8BE86EA}|MisDatos.csproj|c:\\users\\maria fernanda\\onedrive\\systems\\ecolecu\u00E1\\semana12upn\\misdatos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0DE59E1-945B-4065-BC6A-962DB8BE86EA}|MisDatos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Maria Fernanda\\OneDrive\\Systems\\Ecolecu\u00E1\\SEMANA12UPN\\MisDatos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Maria Fernanda\\OneDrive\\Systems\\Ecolecu\u00E1\\SEMANA12UPN\\MisDatos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:01:18.701Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
