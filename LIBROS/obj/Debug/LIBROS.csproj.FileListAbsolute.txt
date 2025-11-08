@@ -1,0 +1,8 @@
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\bin\Debug\LIBROS.exe.config
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\bin\Debug\LIBROS.exe
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\bin\Debug\LIBROS.pdb
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\obj\Debug\LIBROS.csproj.AssemblyReference.cache
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\obj\Debug\LIBROS.csproj.CoreCompileInputs.cache
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\obj\Debug\LIBROS.exe
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\obj\Debug\LIBROS.pdb
+C:\Users\Maria Fernanda\OneDrive\Systems\Ecolecuá\SEMANA12UPN\LIBROS\obj\Debug\LIBROS.exe.config
